@@ -1,0 +1,28 @@
+## Roadmap ##
+
+### Plugin parts ###
+
+- Request
+- Route
+- Controller
+
+- Model
+- Factory / service
+- Formulaire
+- ORM
+- Tests
+
+- Assets
+- Api
+- List Class
+- Traductions
+- Messenger
+
+### Generic parts ###
+- Images
+- Mails
+- Tasks / Console / WP-CLI
+- PSR? Autoload
+- Dependency injection
+- Log
+- Cache
