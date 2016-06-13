@@ -2,7 +2,7 @@
 
 ### Plugin parts ###
 
-- Request
+- Request / Response
 - Route
 - Controller
 
