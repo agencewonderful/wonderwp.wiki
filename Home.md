@@ -23,6 +23,6 @@
 - Mails
 - Tasks / Console / WP-CLI
 - [PSR? Autoload](https://github.com/jeremy-wdf/wonderwp/wiki/AutoLoading)
-- Dependency injection
+- [Dependency injection](https://github.com/jeremy-wdf/wonderwp/wiki/Dependency-Injection)
 - Log
 - Cache
