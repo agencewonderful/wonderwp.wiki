@@ -2,7 +2,7 @@
 
 ### Plugin parts ###
 
-- [Request / Response](/wiki/Request)
+- [Request / Response](jeremy-wdf/wonderwp/wiki/Request)
 - Route
 - Controller
 
