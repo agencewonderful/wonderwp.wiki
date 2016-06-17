@@ -14,6 +14,18 @@ Should we use the symfony one or create a smaller one?
 No?
 - Overkill
 
+### Let's try the symfony proof of concept
+
+Used component: http://api.symfony.com/2.8/Symfony/Component/HttpFoundation/Request.html
+
+But there's no method to access a created request instance
+How to access the request object from anywhere?
+Creation of a Singleton, get instance from singleton
+`$request = Request::getInstance();
+$test = $request->get('test'); //as you would do in symfony
+`
+
+
 ## Response ##
 
 Should we introduce a Symfony like Response object?
