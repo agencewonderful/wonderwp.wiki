@@ -2,7 +2,7 @@
 
 ### Plugin parts ###
 
-- Request / Response
+- [Request / Response](/wiki/Request)
 - Route
 - Controller
 
