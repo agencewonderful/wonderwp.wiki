@@ -8,7 +8,7 @@
 
 - Model
 - Factory / service
-- Formulaire
+- [Forms](https://github.com/jeremy-wdf/wonderwp/wiki/Forms)
 - [ORM](https://github.com/jeremy-wdf/wonderwp/wiki/ORM)
 - Views
 - Tests
