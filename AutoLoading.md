@@ -15,8 +15,7 @@
 - Interact with the loader public methods like `addPsr4` for example to add some autoloading logic
 
 Example:
-`
-	public function autoLoad(AutoLoader $loader){
+`public function autoLoad(AutoLoader $loader){
 
 		$pluginDir = plugin_dir_path( dirname( __FILE__ ) );
 		$loader->addPsr4('WonderWp\\Plugin\\',array(
@@ -25,5 +24,4 @@ Example:
 			$pluginDir . 'public',
 		));
 
-	}
-`
+	}`
