@@ -9,7 +9,8 @@
 - Model
 - Factory / service
 - Formulaire
-- ORM
+- [ORM](https://github.com/jeremy-wdf/wonderwp/wiki/ORM)
+- Views
 - Tests
 
 - Assets
