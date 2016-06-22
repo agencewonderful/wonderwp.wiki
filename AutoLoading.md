@@ -3,7 +3,7 @@
 - Avoid includes / requires...
 - Specify dependencies
 
-# Solution
+# Proposal
 - Using composer
 - Composer works with composer.json objects, that are parsed when running composer install|update
 - Then it creates an autoloader file dynamically under vendor/autoload.php.
