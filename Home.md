@@ -27,3 +27,21 @@
 - [Dependency injection](https://github.com/jeremy-wdf/wonderwp/wiki/Dependency-Injection)
 - Log
 - Cache
+
+
+### Plugin architecture
+- admin
+    - AdminController.php //Backend Controller
+- includes
+    - Activator.php //Activation routine (table creation)
+    - Deactivator.php //Deactivation routine (if any)
+    - Entity.php //Entity definition
+    - ListTable.php //List Table
+    - Manager.php //Main entry point
+    - Form.php //Form definition
+- languages
+    - myplugin.pot
+- public
+    - PublicController.php //FrontEnd Controller
+- index.php
+- myplugin.php
