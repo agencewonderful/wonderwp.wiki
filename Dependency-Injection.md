@@ -1,3 +1,7 @@
+# Needs
+- Injecting dependencies (Instances, factories, configs) within methods so they are not hard coded, and easily interchangeable by new instances without having to rewrite the end code.
+
+# Proposal
 Used component: [Pimple](http://pimple.sensiolabs.org/)
 
 - We need to create a pimple container. But then how do we access it from anywhere in the app?
