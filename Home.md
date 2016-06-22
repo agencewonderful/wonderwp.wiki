@@ -16,7 +16,7 @@
 - Assets
 - Api
 - [List Class](https://github.com/jeremy-wdf/wonderwp/wiki/List-Class)
-- Traductions
+- Translations
 - Messenger
 
 ### Generic parts ###
