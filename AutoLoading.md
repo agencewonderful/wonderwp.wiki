@@ -1,10 +1,16 @@
-We use composer
-Composer works with composer.json objects, that are parsed when running composer install|update
-Then it creates an autoloader file dynamically under vendor/autoload.php.
+# Needs
+- Using Namespaces
+- Avoid includes / requires...
+- Specify dependencies
 
-The problem with this is that when you install a new theme or plugin, you can do it via the admin interface, and it might not get through the composer routine again. That's why we looked for a way to interact with the loader.
+# Solution
+- Using composer
+- Composer works with composer.json objects, that are parsed when running composer install|update
+- Then it creates an autoloader file dynamically under vendor/autoload.php.
 
-Proposed solution:
+- The problem with this is that when you install a new theme or plugin, you can do it via the admin interface, and it might not get through the composer routine again. That's why we looked for a way to interact with the loader.
+
+## Proposed solution:
 - Get autoLoader from dependency injection.
 - Interact with the loader public methods like `addPsr4` for example to add some autoloading logic
 
