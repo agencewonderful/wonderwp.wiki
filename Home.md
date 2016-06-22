@@ -6,7 +6,7 @@
 - [Route](https://github.com/jeremy-wdf/wonderwp/wiki/Route)
 - Controller
 
-- Model
+- [Model / Entity](https://github.com/jeremy-wdf/wonderwp/wiki/Model)
 - Factory / service
 - [Forms](https://github.com/jeremy-wdf/wonderwp/wiki/Forms)
 - [ORM](https://github.com/jeremy-wdf/wonderwp/wiki/ORM)
