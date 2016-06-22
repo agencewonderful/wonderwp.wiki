@@ -3,7 +3,7 @@
 ### Plugin parts ###
 
 - [Request / Response](https://github.com/jeremy-wdf/wonderwp/wiki/Request---Response)
-- Route
+- [Route](https://github.com/jeremy-wdf/wonderwp/wiki/Route)
 - Controller
 
 - Model
