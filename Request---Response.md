@@ -1,3 +1,13 @@
+# Needs
+- For the request part
+    - Accessing $_GET, $_POST, $_REQUEST, $_FILES, $_SESSION, $_COOKIES elements securely
+    - Parameters manipulation
+    - Access current URL
+- For the response part
+    - Is there a particular need?
+
+# Proposal
+
 ## Request ##
 
 Should we introduce a Symfony like Request object?
@@ -8,6 +18,7 @@ Yes?
 - Could allow us to abstract parameters manipulation
 - Could give us access to current page url as variable, to current page params as array
 - Centralises and structures all these things under one object
+- Imitate the HTTP Request mechanism
 
 Should we use the symfony one or create a smaller one?
 
@@ -33,6 +44,7 @@ Should we introduce a Symfony like Response object?
 Yes?
 - Useful for APIs
 - Controllers return always the same object
+- Standardizes controller output
 
 Yes as a reference you can use, but not mandatory for a controller to return it?
 
