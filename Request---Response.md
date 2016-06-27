@@ -34,6 +34,7 @@ How to access the request object from anywhere?
 Creation of a Singleton, get instance from singleton
 `$request = Request::getInstance();
 $test = $request->get('test'); //as you would do in symfony`
+
 It seems the vendor version is a bit too heavy for what we want, it would be interesting to create a smaller middleware, part of the framework that only does what we need.
 
 ## Response ##
