@@ -28,6 +28,6 @@ Example:
 
 While this sounded interesting, it would be better to add a composer.json file at the root of the plugin. File that would be read by an autoload method, not in the plugin directly, but in its parent. This way, if the autoload routine changes, we wouldn't have to go back to our plugins and change every autoload method.
 
-## Proposed solution 1:
+## Proposed solution 2:
 
 Coming soon.
