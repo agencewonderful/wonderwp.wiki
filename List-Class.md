@@ -6,3 +6,4 @@
 
 # Proposal
 - Intermediate list table that abstract most of the common logic.
+ex https://github.com/jeremy-wdf/wonderwp/blob/feature/poc/src/APlugin/ListTable.php
