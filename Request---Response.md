@@ -33,9 +33,8 @@ But there's no method to access a created request instance
 How to access the request object from anywhere?
 Creation of a Singleton, get instance from singleton
 `$request = Request::getInstance();
-$test = $request->get('test'); //as you would do in symfony
-`
-
+$test = $request->get('test'); //as you would do in symfony`
+It seems the vendor version is a bit too heavy for what we want, it would be interesting to create a smaller middleware, part of the framework that only does what we need.
 
 ## Response ##
 
@@ -52,4 +51,6 @@ Should we use the symfony one or create a smaller one?
 
 No?
 - We don't reason in pages, but in page parts
+
+The request response doesn't seem to be particularly relevant in the WordPress's context. We'll probably use some kind of response object from within APIs though, but that would be part of a different context, not this one.
 
