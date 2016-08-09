@@ -30,4 +30,5 @@ That can be an issue when the object attributes are private. What are the soluti
 - A trait? That's not really the purpose of the trait because in our case, our trait would be compulsory.
 - Impose attributes to be protected and not private? That would be too extreme in face of our philosophy to bring industrial code quality to WordPress.
 - An interface implemented by the entity imposing to redefine the getAttributes method? That would ensure the method is in the right place, but still you'd copy paste the same code in every entity which is not right.
-- Closure. Found this link, https://ocramius.github.io/blog/accessing-private-php-class-members-without-reflection/, tried the solution, that worked very nicely. You can see private properties and all. \o/
+- Closure. Found this link, https://ocramius.github.io/blog/accessing-private-php-class-members-without-reflection/, tried the solution, that worked very nicely. You can see private properties and all, but you are limited to php attributes, with no access to annotations.
+- Doctrine annotations. Uses reflection, probably slower, but you have access to much more information via doctrine like more precise type, length, nullable, columnName... Much more interesting in relation to the form subject. Let's use that.
