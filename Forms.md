@@ -6,6 +6,8 @@
 - Be able to create different field types to add them easily
 
 #Proposal
+
+##Build
 - Symfony form component?
 - Too heavy?
 
@@ -14,6 +16,18 @@
 - loop on each model field, and foreach get typeClass to load via dependency injection
 - Each type class would have a render method
 
-Validation
+##Validation
 - Creation of a validation class with several methods
 - for each field, specify which methods to call. All called methods need to return true for the field to be considered valid
+
+###Implementation
+The idea is that the entity (=model) should not have any logic regarding this form concept.
+So if we want the form instance to automatically build the form fields from an entity, it needs to loop through its attributes.
+That can be an issue when the object attributes are private. What are the solutions?
+
+- get_object_vars? If Entity attributes are private, it returns nothing.
+- a getAttributes method on the entity? If attributes are private, this method would need to be written on the entity itself because we can't abstract the code to a parent class that would not see it child's private attributes.
+- A trait? That's not really the purpose of the trait because in our case, our trait would be compulsory.
+- Impose attributes to be protected and not private? That would be too extreme in face of our philosophy to bring industrial code quality to WordPress.
+- An interface implemented by the entity imposing to redefine the getAttributes method? That would ensure the method is in the right place, but still you'd copy paste the same code in every entity which is not right.
+- Closure. Found this link, https://ocramius.github.io/blog/accessing-private-php-class-members-without-reflection/, tried the solution, that worked very nicely. You can see private properties and all. \o/
