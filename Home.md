@@ -2,29 +2,29 @@
 
 ### Plugin parts ###
 
-- [Request / Response](https://github.com/jeremy-wdf/wonderwp/wiki/Request---Response)
-- [Route](https://github.com/jeremy-wdf/wonderwp/wiki/Route)
+- **Request / Response**
+- **Route**
 - Controller
 
 - [Model / Entity](https://github.com/jeremy-wdf/wonderwp/wiki/Model)
-- Factory / service
-- [Forms](https://github.com/jeremy-wdf/wonderwp/wiki/Forms)
-- [ORM](https://github.com/jeremy-wdf/wonderwp/wiki/ORM)
+- **Factory / service**
+- **Forms**
+- **ORM**
 - Views
 - Tests
 
 - Assets
-- Api
+- **Api**
 - [List Class](https://github.com/jeremy-wdf/wonderwp/wiki/List-Class)
 - [Translations](https://github.com/jeremy-wdf/wonderwp/wiki/Translations)
 - Messenger
 
-- [File architecture](https://github.com/jeremy-wdf/wonderwp/wiki/Plugin-File-Architecture)
+- **File architecture**
 
 ### Generic parts ###
 - Images
-- Mails
-- Tasks / Console / WP-CLI
+- **Mails**
+- **Tasks / Console / WP-CLI**
 - [PSR? Autoload](https://github.com/jeremy-wdf/wonderwp/wiki/AutoLoading)
 - [Dependency injection](https://github.com/jeremy-wdf/wonderwp/wiki/Dependency-Injection)
 - Log
