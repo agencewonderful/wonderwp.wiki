@@ -25,8 +25,8 @@
 - Images
 - **Mails**
 - **Tasks / Console / WP-CLI**
-- [PSR? Autoload](https://github.com/jeremy-wdf/wonderwp/wiki/AutoLoading)
-- [Dependency injection](https://github.com/jeremy-wdf/wonderwp/wiki/Dependency-Injection)
+- **PSR? Autoload**
+- **Dependency injection**
 - Log
 - Cache
 
